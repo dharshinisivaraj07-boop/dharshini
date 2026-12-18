@@ -1,103 +1,307 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Grand Palace Hotel</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Palace Hotel</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.hero {
+    background: linear-gradient(#0008,#0008),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 130px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: gold;
+    color: #172b4d;
+    padding: 12px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #172b4d;
+    margin-bottom: 25px;
+}
+
+.room-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.room-card {
+    background: white;
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0002;
+}
+
+.room-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.room-card h3 {
+    margin: 12px;
+}
+
+.room-card p {
+    color: #b8860b;
+    font-weight: bold;
+}
+
+button {
+    background: #172b4d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+button:hover {
+    background: #b8860b;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.reset-btn {
+    background: #777;
+}
+
+#confirmation {
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #e1f5e5;
+    color: #17632b;
+    border-radius: 8px;
+    display: none;
+}
+
+.facilities {
+    list-style-position: inside;
+    line-height: 2;
+}
+
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .section {
+        padding: 35px 5%;
+    }
+
+    .room-card {
+        width: 100%;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <center>
-        <h1>GRAND PALACE HOTEL</h1>
-        <h3>Welcome to Our Hotel</h3>
-        <hr>
+<header>
+    <h1>GRAND PALACE HOTEL</h1>
+    <p>Welcome to Our Hotel</p>
 
-        <a href="#home">Home</a> |
-        <a href="#about">About</a> |
-        <a href="#rooms">Rooms</a> |
-        <a href="#booking">Booking</a> |
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#booking">Booking</a>
         <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-        <hr>
-    </center>
+<section id="home" class="hero">
+    <h2>Welcome to Grand Palace Hotel</h2>
+    <p>Experience Luxury, Comfort and Happiness</p>
+    <a href="#booking" class="btn">Book Your Stay</a>
+</section>
 
-    <h2 id="home">Welcome to Grand Palace Hotel</h2>
-    <center>
-        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
-             width="600" height="300">
-    </center>
+<section id="about" class="section">
+    <h2>About Our Hotel</h2>
+    <p>Grand Palace Hotel provides comfortable rooms,
+    delicious food and excellent customer service.
+    Enjoy your stay with luxury and comfort.</p>
+</section>
 
-    <h2 id="about">About Our Hotel</h2>
-    <p>
-        Grand Palace Hotel provides comfortable rooms,
-        delicious food and excellent customer service.
-        Enjoy your stay with luxury and comfort.
-    </p>
+<section id="rooms" class="section">
+    <h2>Our Rooms</h2>
 
-    <hr>
+    <div class="room-container">
 
-    <h2 id="rooms">Our Rooms</h2>
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32" alt="Single Room">
+            <h3>Single Room</h3>
+            <p>₹1500 / Night</p>
+            <button onclick="selectRoom('Single Room')">Select Room</button>
+        </div>
 
-    <h3>1. Single Room</h3>
-    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32"
-         width="300" height="200">
-    <p>Price: ₹1500 per night</p>
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace" alt="Double Room">
+            <h3>Double Room</h3>
+            <p>₹2500 / Night</p>
+            <button onclick="selectRoom('Double Room')">Select Room</button>
+        </div>
 
-    <h3>2. Double Room</h3>
-    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace"
-         width="300" height="200">
-    <p>Price: ₹2500 per night</p>
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6" alt="Deluxe Room">
+            <h3>Deluxe Room</h3>
+            <p>₹4000 / Night</p>
+            <button onclick="selectRoom('Deluxe Room')">Select Room</button>
+        </div>
 
-    <h3>3. Deluxe Room</h3>
-    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6"
-         width="300" height="200">
-    <p>Price: ₹4000 per night</p>
+    </div>
+</section>
 
-    <hr>
+<section id="booking" class="section">
+    <h2>Room Booking Form</h2>
 
-    <h2 id="booking">Room Booking Form</h2>
+    <form id="bookingForm">
 
-    <form>
         <label>Customer Name:</label>
-        <input type="text" required>
-        <br><br>
+        <input type="text" id="name" required>
 
         <label>Email:</label>
-        <input type="email" required>
-        <br><br>
+        <input type="email" id="email" required>
 
         <label>Phone Number:</label>
-        <input type="tel" required>
-        <br><br>
+        <input type="tel" id="phone" pattern="[0-9]{10}" required>
 
         <label>Check-in Date:</label>
-        <input type="date" required>
-        <br><br>
+        <input type="date" id="checkin" required>
 
         <label>Check-out Date:</label>
-        <input type="date" required>
-        <br><br>
+        <input type="date" id="checkout" required>
 
         <label>Select Room:</label>
-        <select>
+        <select id="room" required>
+            <option value="">Choose Room</option>
             <option>Single Room</option>
             <option>Double Room</option>
             <option>Deluxe Room</option>
         </select>
-        <br><br>
 
         <label>Number of Guests:</label>
-        <input type="number" min="1">
-        <br><br>
+        <input type="number" id="guests" min="1" required>
 
-        <input type="submit" value="Book Now">
-        <input type="reset" value="Reset">
+        <button type="submit">Book Now</button>
+        <button type="reset" class="reset-btn">Reset</button>
+
     </form>
 
-    <hr>
+    <div id="confirmation"></div>
+</section>
 
+<section class="section">
     <h2>Our Facilities</h2>
-    <ul>
+
+    <ul class="facilities">
         <li>Free Wi-Fi</li>
         <li>Swimming Pool</li>
         <li>Restaurant</li>
@@ -105,20 +309,87 @@
         <li>Parking</li>
         <li>Air Conditioning</li>
     </ul>
+</section>
 
-    <hr>
-
-    <h2 id="contact">Contact Us</h2>
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
     <p>Email: grandpalace@gmail.com</p>
     <p>Phone: +91 9876543210</p>
     <p>Address: Chennai, Tamil Nadu, India</p>
+</section>
 
-    <hr>
+<footer>
+    <h3>Thank You for Visiting!</h3>
+    <p>Copyright © 2026 Grand Palace Hotel</p>
+</footer>
 
-    <center>
-        <h3>Thank You for Visiting!</h3>
-        <p>Copyright © 2026 Grand Palace Hotel</p>
-    </center>
+<script>
+// Select Room
+function selectRoom(roomName) {
+    document.getElementById("room").value = roomName;
+
+    document.getElementById("booking").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// Set minimum date
+const today = new Date().toISOString().split("T")[0];
+
+document.getElementById("checkin").min = today;
+document.getElementById("checkout").min = today;
+
+// Validate checkout date
+document.getElementById("checkin").addEventListener("change", function() {
+    document.getElementById("checkout").min = this.value;
+
+    if (document.getElementById("checkout").value <= this.value) {
+        document.getElementById("checkout").value = "";
+    }
+});
+
+// Booking Form
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const checkin = document.getElementById("checkin").value;
+    const checkout = document.getElementById("checkout").value;
+    const room = document.getElementById("room").value;
+    const guests = document.getElementById("guests").value;
+
+    if (new Date(checkout) <= new Date(checkin)) {
+        alert("Check-out date must be after check-in date!");
+        return;
+    }
+
+    const confirmation = document.getElementById("confirmation");
+
+    confirmation.innerHTML = `
+        <h3>Booking Request Submitted!</h3>
+        <p>Customer Name: ${name}</p>
+        <p>Email: ${email}</p>
+        <p>Phone: ${phone}</p>
+        <p>Room: ${room}</p>
+        <p>Check-in: ${checkin}</p>
+        <p>Check-out: ${checkout}</p>
+        <p>Guests: ${guests}</p>
+        <p>Thank you for choosing Grand Palace Hotel!</p>
+        <p><b>This is a demo confirmation, not a confirmed reservation.</b></p>
+    `;
+
+    confirmation.style.display = "block";
+    confirmation.scrollIntoView({ behavior: "smooth" });
+});
+
+// Reset Form
+document.getElementById("bookingForm").addEventListener("reset", function() {
+    document.getElementById("confirmation").style.display = "none";
+});
+</script>
 
 </body>
 </html>
